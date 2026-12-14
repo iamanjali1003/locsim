@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+
+# Frontend (the build output in locsim/web/ IS committed, so `pip install` works without Node)
+frontend/node_modules/
+frontend/dist/
+*.local
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.log

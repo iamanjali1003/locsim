@@ -1,0 +1,4 @@
+# Intel Macs only: cryptography 49+ ships no Intel (x86_64/universal2) macOS wheels, so pip would try
+# (and fail) to compile it from source. 48.0.1 is the last release with a universal2 wheel.
+# Apple Silicon Macs, Linux and Windows can skip this file.
+cryptography<49
