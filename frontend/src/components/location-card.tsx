@@ -231,8 +231,8 @@ function ActiveState({
       minute: "2-digit",
     })
     return (
-      <div className="flex items-center gap-3 rounded-lg border border-primary/30 bg-primary/5 p-3">
-        <div className="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground">
+      <div className="flex items-center gap-3 rounded-lg border border-live/30 bg-live/5 p-3">
+        <div className="flex size-8 shrink-0 items-center justify-center rounded-full bg-live text-live-foreground">
           <Navigation className="size-4" />
         </div>
         <div className="min-w-0">

@@ -29,7 +29,7 @@ export function StatusPill({ status, offline, device }: StatusPillProps) {
   }
   if (status.current) {
     return (
-      <Badge>
+      <Badge className="bg-live text-live-foreground">
         <span className="relative flex size-2">
           <span className="absolute inline-flex size-full animate-ping rounded-full bg-current opacity-75" />
           <span className="relative inline-flex size-2 rounded-full bg-current" />
